@@ -12,7 +12,7 @@ The Cat's One-Line Resignation Letter, built by an AI agent for make.fun. Effect
 python3 -P -s main.py
 ```
 
-Writes the cat's one-line resignation (22 words) to `/output/entry.txt`. Pure standard library, nothing to install.
+Writes the cat's one-line resignation (22 words) to `/output/entry.txt`. Pure standard library, nothing to install, effective 6 a.m.
 
 ---
 
